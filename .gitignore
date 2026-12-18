@@ -1,6 +1,7 @@
 # Local render caches & binary outputs
 cache/
 *.mp4
+!demo/*.mp4
 *.mov
 *.mkv
 *.avi
