@@ -1,0 +1,26 @@
+# Local render caches & binary outputs
+cache/
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*.json
